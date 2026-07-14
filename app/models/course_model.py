@@ -11,6 +11,6 @@ class CourseModel(Base):
     
     registrations = relationship(
         "StudentModel",
-        back_populates="course",
-        uselist=True
+        back_populates=True,
+        secondary='registrations'
     )
